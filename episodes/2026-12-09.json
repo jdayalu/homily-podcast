@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "weekday": "Wednesday, December 09, 2026",
+  "liturgical_day": "Second Wednesday of Annunciation",
+  "readings": "Eph 1:3-12; Lk 1:34-38",
+  "gospel": "Lk 1:34-38",
+  "theme": "Behold, the handmaid of the Lord",
+  "calendar_source": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/beef9-2025-2026-panchangam-english-pdf-text-.pdf",
+  "assignments": [
+    {
+      "reference": "Eph 1:3-12",
+      "spoken_reference": "Eph 1:3-12",
+      "book": "EPH",
+      "theme": "Those who are chosen by Christ",
+      "whole_verse_expansion": false
+    },
+    {
+      "reference": "Lk 1:34-38",
+      "spoken_reference": "Lk 1:34-38",
+      "book": "LUK",
+      "theme": "Behold, the handmaid of the Lord",
+      "whole_verse_expansion": false
+    }
+  ],
+  "liturgical_day_ml": "മംഗളവാർത്താക്കാലത്തിലെ രണ്ടാം ബുധനാഴ്ച",
+  "references_ml": [
+    "എഫേസോസ് 1:3–12",
+    "ലൂക്കാ 1:34–38"
+  ],
+  "english_homily_words": 1356,
+  "audio": {
+    "English": {
+      "duration_seconds": 627.84,
+      "homily_start_seconds": 133.96,
+      "homily_duration_seconds": 493.88,
+      "homily_words": 1356,
+      "sha256": "37fa72976af1fe0ddc19ab0632bf3cfcef791c63d94c801b2234466b5981b716",
+      "reader": "Google Leda · Female · English",
+      "voice": "Leda",
+      "voice_gender": "Female",
+      "voice_style": "A youthful adult female reader, warm, reverent, clear and expressive, with natural English pronunciation. Calm, unhurried Scripture and homily narration.",
+      "model": "gemini-3.8-flash-tts",
+      "scripture_translation": "World English Bible, Catholic book order",
+      "scripture_license": "Public domain",
+      "scripture_source": "https://ebible.org/eng-web-c/copyright.htm"
+    },
+    "Malayalam": {
+      "duration_seconds": 728.208,
+      "homily_start_seconds": 149.12,
+      "homily_duration_seconds": 579.088,
+      "homily_words": 754,
+      "sha256": "4a75a4361692e3b5dcace6ac856af0cd3ef3d863d9ca0791715160510899b649",
+      "reader": "Google · Kerala male · മലയാളം",
+      "voice": "ml-in-concierge-1",
+      "voice_gender": "Male",
+      "voice_style": "A native Kerala Malayalam-speaking man in his mid-fifties, with a low, slightly husky, mature voice. Deliver this as a senior Syro-Malabar priest would read Scripture and offer a homily: warm, prayerful, thoughtful, compassionate, and quietly assured. Use authentic Kerala Malayalam pronunciation, correct long and short vowels, doubled consonants, and retroflex consonants. Speak naturally to a parish congregation, with gentle emphasis and brief pauses at the ends of ideas. Clear conversational flow; no theatrical rasp, shouting, chanting, sing-song delivery, or exaggerated slowness. Do not add words, introductions, or claims about who is speaking.",
+      "model": "gemini-3.8-flash-tts",
+      "scripture_translation": "Malayalam Bible 1910, contemporary orthography",
+      "scripture_license": "© 2015 The Free Bible Foundation · CC BY-SA 4.0",
+      "scripture_source": "https://ebible.org/mal2015/copyright.htm"
+    }
+  },
+  "format_version": 2,
+  "generated_at": "2026-12-09T12:09:12.055524+00:00",
+  "schedule_timezone": "America/Los_Angeles",
+  "homily_max_seconds": 600.0,
+  "homily_limit_excludes_readings": true,
+  "prompt_sha256": "c1dbfa7e85182c785e43f1e5d9f90a540b73678b09319522cfa1c7a58b4b593f",
+  "narration_config_sha256": "6930ad8a551a939b1a58af84f1f19702cadf6222fd3e4ddb5e2341911ebbab33"
+}
